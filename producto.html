@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Coolbox</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/slaider.css">
+    <link rel="stylesheet" href="assets/css/vendido.css">
+    <link rel="stylesheet" href="assets/css/categorias.css">
+    <link rel="stylesheet" href="assets/css/reseñas.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/producto.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+
+<header class="navbar">
+    <div class="nav-container">
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+            <img src="https://coolboxpe.vtexassets.com/assets/vtex.file-manager-graphql/images/d9ae27f0-f2b8-458f-b527-38489a24308e___b42588992c82b8e11076b72bf89bf427.svg" alt="Coolbox">
+        </a>
+
+        <!-- Botón Categorías -->
+        <button class="btn-categorias">
+            <span class="menu-icon">&#9776;</span> Categorías
+        </button>
+
+        <!-- Buscador -->
+        <div class="search-box">
+            <input type="text" placeholder="¿Qué estás buscando?">
+            <button class="search-btn">&#128269;</button>
+        </div>
+
+        <!-- Enlaces de usuario -->
+        <div class="user-links">
+            <a href="#"><span><i class="fa-solid fa-user"></i></span> Iniciar sesión</a>
+            <a href="#"><span><i class="fa-solid fa-bag-shopping"></i></span> Mis compras</a>
+            <a href="#" class="cart-icon"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+
+        <!-- Botón hamburguesa en móvil -->
+        <div class="mobile-menu-btn" id="mobileMenuBtn">&#9776;</div>
+    </div>
+
+    <!-- Menú móvil -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#">Iniciar sesión</a>
+        <a href="#">Mis compras</a>
+        <a href="#">Categorías</a>
+    </div>
+</header>
+
+
+
+<section>
+    <div class="w100">
+        <div class="contenedorFlexAple">
+            <div class="contenedorImgAple">
+                <div class="contenedorImgPequeñas">
+                    <img class="miniatura" src="https://coolboxpe.vtexassets.com/arquivos/ids/348470-1200-1200?v=638445582416900000&width=1200&height=1200&aspect=true" alt="">
+                    <img class="miniatura" src="https://coolboxpe.vtexassets.com/arquivos/ids/348525-1200-1200?v=638723871090330000&width=1200&height=1200&aspect=true" alt="">
+                    <img class="miniatura" src="https://coolboxpe.vtexassets.com/arquivos/ids/348526-1200-1200?v=638723871090500000&width=1200&height=1200&aspect=true" alt="">
+                </div>
+                <img class="contenedorImgGrande" src="https://coolboxpe.vtexassets.com/arquivos/ids/348470-1200-1200?v=638445582416900000&width=1200&height=1200&aspect=true" alt="">
+            </div>
+            <div class="contenedorInfoAple">
+                <h4>APPLE</h4>
+                <h2 class="info">Celular Samsung Galaxy A06 4G 64GB, 4GB RAM, cámara principal 50MP, cámara frontal 8MP, 6.7", negro</h2>
+
+                <div class="flexPrecios precioFlex">
+                    <p class="precioActual">S/2,899</p>
+                    <p class="precioDescuento">S/3,199</p>
+                </div>
+
+                <div class="flexMetodoPagos">
+                    <img src="https://coolboxpe.vtexassets.com/arquivos/bank-bbva.svg" alt="">
+                    <img src="https://coolboxpe.vtexassets.com/arquivos/bank-bcp.svg" alt="">
+                    <img src="https://coolboxpe.vtexassets.com/arquivos/bank-diners.svg" alt="">
+                    <img src="https://coolboxpe.vtexassets.com/arquivos/bank-interbank.svg" alt="">
+                </div>
+
+                <form>
+                    <!--CONTADOR (CANTIFDADS)-->
+                       
+                        <div class="contador">
+                            <button type="button" class="btn" id="decrementar">-</button>
+                            <input type="number" name="contador" id="contador" class="contador-numero sin-flechas" value="1">
+                            <button type="button" class="btn" id="incrementar">+</button>
+                        </div>
+
+                        <!--botom paa agregar al carritop-->
+                        <button type="submit" id="agregar-carrito" class="agregarCarro">Agregar al carrito</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!--foooter-->
+<footer>
+    <div class="w100">
+        <div class="containerFooter">
+            <div class="footerContenedor">
+                <!-- Logo -->
+                <div class="logo">
+                    <img src="https://coolboxpe.vtexassets.com/assets/vtex/assets-builder/coolboxpe.store-theme/0.1.41/logo--inverse___3a15b0640cc80cad575a9c46e847f1f4.svg" alt="Coolbox">
+                </div>
+
+                <h3 class="titleContacto">Contáctanos</h3>
+                <div class="flexContactos">
+                    <a href=""><i class="fa-brands fa-whatsapp"></i> Atención por wasap</a>
+                    <a href=""><i class="fa-solid fa-phone"></i> Atención por wasap+01 895 3256</a>
+                    <a href=""><i class="fa-solid fa-calendar"></i> Lun - Sab 9:00 am 6:00 pm</a>
+                    <a href=""><i class="fa-solid fa-envelope"></i> Servicioalcliente@peru.com</a>
+                    <a href=""> <i class="fa-solid fa-envelope"></i> gerenciasac@rasperu.com</a>
+                </div>
+            </div>
+
+            <div class="footerContenedor">
+                
+
+                <h3>Contáctanos</h3>
+                
+                <div class="contenedorFooter">
+                    <p>¿Quienes Somos?</p>
+                    <p>Canales de atencion</p>
+                    <p>Compra facil y seguro</p>
+                    <p>Metodo de pago</p>
+                </div>
+            </div>
+
+
+            <div class="footerContenedor">
+                
+
+                <h3>Servicio al cliente</h3>
+                
+                <div class="contenedorFooter">
+                    <p>Factura electronica</p>
+                    <p>Ventas corporativas</p>
+                    <p>Vende con nosotros</p>
+                    <p>Disponibilidad de productos</p>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="redesPgos">
+            <div class="FlexRedes">
+                <div class="redes"><a href=""><i class="fa-brands fa-facebook"></i></a></div>
+                <div class="redes"><a href=""><i class="fa-brands fa-instagram"></i></a></div>
+                <div class="redes"><a href=""><i class="fa-brands fa-youtube"></i></a></div>
+                <div class="redes"><a href=""><i class="fa-brands fa-tiktok"></i></a></div>
+            </div>
+            <div class="metodoPagos">
+                <img src="https://coolboxpe.vtexassets.com/assets/vtex.file-manager-graphql/images/4b46f22a-154b-45d6-a8dd-f317f2e2c76d___a41358efe1241a261629050c89ff0931.png" alt="">
+            </div>
+        </div>
+    </div>
+</footer>
+<!--foooter-->
+
+
+
+<script src="assets/js/nav..js" ></script>
+<script src="assets/js/reseñas.js"></script>
+<script src="assets/js/carrito.js"></script>
+<script src="assets/js/fotos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</body>
+</html>
